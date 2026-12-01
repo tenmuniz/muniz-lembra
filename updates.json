@@ -1,5 +1,5 @@
 {
-  "version": "2.1.0",
-  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/2.1.0/MunizLembra-2.1.0.apk",
-  "notes": "Cabecalho novo: seu nome na saudacao, sua foto no lugar da bolinha com M, hora enorme com segundos vivos e a data em duas linhas. Embaixo do relogio, o arco do dia mostra onde voce esta nas 24 horas e cada bolinha colorida e um lembrete de hoje no horario dele. O fundo muda de cor com o seu dia: verde-agua de manha, violeta a tarde, coral no fim da tarde, azul de madrugada. Toque na foto para trocar nome e imagem. Widget refeito com barra do dia, cabecalho curto e a correcao do rotulo Amanha que encostava no titulo."
+  "version": "2.2.0",
+  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/2.2.0/MunizLembra-2.2.0.apk",
+  "notes": "Nova aba de Anotacoes na barra de baixo, ao lado de Hoje. Um campo, um microfone e um botao: sem data obrigatoria, sem alarme, so o texto. Enquanto voce escreve ou fala, o app mostra o que entendeu: data (dia 8, amanha, sexta que vem), hora (14:30, 19h), dinheiro (R$ 350, 1.234,56, 1200 reais) com total quando ha varios valores, telefone e e-mail. Se a anotacao cita uma data, aparece o botao Virar lembrete para... Cartoes com busca, fixar no topo e apagar com desfazer."
 }
