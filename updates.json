@@ -1,5 +1,5 @@
 {
-  "version": "2.2.0",
-  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/2.2.0/MunizLembra-2.2.0.apk",
-  "notes": "Nova aba de Anotacoes na barra de baixo, ao lado de Hoje. Um campo, um microfone e um botao: sem data obrigatoria, sem alarme, so o texto. Enquanto voce escreve ou fala, o app mostra o que entendeu: data (dia 8, amanha, sexta que vem), hora (14:30, 19h), dinheiro (R$ 350, 1.234,56, 1200 reais) com total quando ha varios valores, telefone e e-mail. Se a anotacao cita uma data, aparece o botao Virar lembrete para... Cartoes com busca, fixar no topo e apagar com desfazer."
+  "version": "2.3.0",
+  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/2.3.0/MunizLembra-2.3.0.apk",
+  "notes": "A aba de baixo virou Lembretes e perdeu o numero de notas. As anotacoes agora sao uma folha de caderno com pauta, margem e letra de caneta azul, vermelha e verde, com o dia escrito na margem. Data em verde-agua, hora em azul, dinheiro em ambar, telefone e e-mail em violeta: cada tipo de informacao tem cor propria no papel e dentro do editor, com marca-texto por cima. A aba pede biometria ou senha do aparelho toda vez que abre e tranca ao sair. O ditado nao encerra mais numa pausa curta. Tocar em qualquer linha abre a edicao, e toda frase comeca com maiuscula sozinha."
 }
