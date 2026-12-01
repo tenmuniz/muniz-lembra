@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/1.2.0/MunizLembra-1.2.0.apk",
-  "notes": "Interface nova: cores por categoria e botoes que respondem ao toque. A bolinha do lembrete agora abre um menu (concluir, adiar 10 min, 1 hora ou amanha, repetir, editar e apagar com confirmacao). O aviso chega marcado ALARME ou LEMBRETE e a tela cheia escreve ALARME TOCANDO AGORA. O ditado por voz nao corta mais cedo, o app entende varias datas na mesma frase e le melhor os prints."
+  "version": "1.3.0",
+  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/1.3.0/MunizLembra-1.3.0.apk",
+  "notes": "Hora e data grandes no topo, atualizando ao vivo — toque para abrir o calendario. Calendario do mes com um ponto colorido em cada dia que tem lembrete e a lista do dia escolhido. Os lembretes agora ficam separados por horizonte: atrasados, hoje, amanha, esta semana, este mes, este ano e mais para frente. Arraste o cartao para a direita para concluir e para a esquerda para excluir, com confirmacao. O circulo escuro virou um selo colorido com o dia e o mes."
 }
