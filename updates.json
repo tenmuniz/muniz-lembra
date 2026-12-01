@@ -1,5 +1,5 @@
 {
-  "version": "1.3.0",
-  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/1.3.0/MunizLembra-1.3.0.apk",
-  "notes": "Hora e data grandes no topo, atualizando ao vivo — toque para abrir o calendario. Calendario do mes com um ponto colorido em cada dia que tem lembrete e a lista do dia escolhido. Os lembretes agora ficam separados por horizonte: atrasados, hoje, amanha, esta semana, este mes, este ano e mais para frente. Arraste o cartao para a direita para concluir e para a esquerda para excluir, com confirmacao. O circulo escuro virou um selo colorido com o dia e o mes."
+  "version": "2.0.0",
+  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/2.0.0/MunizLembra-2.0.0.apk",
+  "notes": "Insistencia ate voce confirmar: se o aviso tocar e voce nao responder, ele volta em 5, 10, 15 e 20 minutos, ate 6 vezes, com a tela apagada. Uma notificacao fixa com cronometro ao vivo mostra o que esta esperando, com Ciente e Ciente em todos, e abre uma tela nova so com os pendentes. Widget 4x2 na tela inicial com os proximos lembretes e cor por categoria. Ciente, Concluir e Adiar agora sao coisas diferentes: Ciente nao conclui, so para de insistir. Auditoria: editar o horario de um lembrete agora faz ele tocar de novo, abrir notificacao com o app aberto funciona, banco migra sem apagar nada e a varredura de perdidos nao estoura mais."
 }
