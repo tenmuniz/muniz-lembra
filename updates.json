@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
-  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/2.0.0/MunizLembra-2.0.0.apk",
-  "notes": "Insistencia ate voce confirmar: se o aviso tocar e voce nao responder, ele volta em 5, 10, 15 e 20 minutos, ate 6 vezes, com a tela apagada. Uma notificacao fixa com cronometro ao vivo mostra o que esta esperando, com Ciente e Ciente em todos, e abre uma tela nova so com os pendentes. Widget 4x2 na tela inicial com os proximos lembretes e cor por categoria. Ciente, Concluir e Adiar agora sao coisas diferentes: Ciente nao conclui, so para de insistir. Auditoria: editar o horario de um lembrete agora faz ele tocar de novo, abrir notificacao com o app aberto funciona, banco migra sem apagar nada e a varredura de perdidos nao estoura mais."
+  "version": "2.1.0",
+  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/2.1.0/MunizLembra-2.1.0.apk",
+  "notes": "Cabecalho novo: seu nome na saudacao, sua foto no lugar da bolinha com M, hora enorme com segundos vivos e a data em duas linhas. Embaixo do relogio, o arco do dia mostra onde voce esta nas 24 horas e cada bolinha colorida e um lembrete de hoje no horario dele. O fundo muda de cor com o seu dia: verde-agua de manha, violeta a tarde, coral no fim da tarde, azul de madrugada. Toque na foto para trocar nome e imagem. Widget refeito com barra do dia, cabecalho curto e a correcao do rotulo Amanha que encostava no titulo."
 }
