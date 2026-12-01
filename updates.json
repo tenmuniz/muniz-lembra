@@ -1,5 +1,5 @@
 {
-  "version": "2.3.0",
-  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/2.3.0/MunizLembra-2.3.0.apk",
-  "notes": "A aba de baixo virou Lembretes e perdeu o numero de notas. As anotacoes agora sao uma folha de caderno com pauta, margem e letra de caneta azul, vermelha e verde, com o dia escrito na margem. Data em verde-agua, hora em azul, dinheiro em ambar, telefone e e-mail em violeta: cada tipo de informacao tem cor propria no papel e dentro do editor, com marca-texto por cima. A aba pede biometria ou senha do aparelho toda vez que abre e tranca ao sair. O ditado nao encerra mais numa pausa curta. Tocar em qualquer linha abre a edicao, e toda frase comeca com maiuscula sozinha."
+  "version": "2.4.0",
+  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/2.4.0/MunizLembra-2.4.0.apk",
+  "notes": "A letra do caderno virou a Patrick Hand, manuscrita mas de imprensa: cada letra separada, muito mais facil de ler. O caderno agora tem paginas de verdade: cada dia ganha a sua folha, da mais recente para a mais antiga, com o nome do mes separando um mes do outro - dentro do dia a folha cresce, entre os dias aparece uma folha nova. O marca-texto saiu: data, hora, dinheiro e contato passam a ser escritos com outra caneta, em outra cor, so na palavra. O aviso de Desfazer aparece unicamente quando algo e apagado, some sozinho em poucos segundos e devolve a anotacao na folha do dia em que ela foi escrita."
 }
