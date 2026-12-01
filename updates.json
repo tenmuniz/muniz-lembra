@@ -1,0 +1,5 @@
+{
+  "version": "1.1.0",
+  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/1.1.0/MunizLembra-1.1.0.apk",
+  "notes": "Tela inicial nova: escrever, ditar, fotografar/printar e anexar PDF no mesmo cartao. Alarme agora usa setAlarmClock, que o Android entrega mesmo com a tela bloqueada, mais um guarda que recupera alarme perdido. Botao de atualizar em Ajustes. Botao de testar o alarme em 10 segundos."
+}
