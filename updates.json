@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/1.1.0/MunizLembra-1.1.0.apk",
-  "notes": "Tela inicial nova: escrever, ditar, fotografar/printar e anexar PDF no mesmo cartao. Alarme agora usa setAlarmClock, que o Android entrega mesmo com a tela bloqueada, mais um guarda que recupera alarme perdido. Botao de atualizar em Ajustes. Botao de testar o alarme em 10 segundos."
+  "version": "1.2.0",
+  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/1.2.0/MunizLembra-1.2.0.apk",
+  "notes": "Interface nova: cores por categoria e botoes que respondem ao toque. A bolinha do lembrete agora abre um menu (concluir, adiar 10 min, 1 hora ou amanha, repetir, editar e apagar com confirmacao). O aviso chega marcado ALARME ou LEMBRETE e a tela cheia escreve ALARME TOCANDO AGORA. O ditado por voz nao corta mais cedo, o app entende varias datas na mesma frase e le melhor os prints."
 }
