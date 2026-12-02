@@ -1,5 +1,5 @@
 {
-  "version": "2.6.0",
-  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/2.6.0/MunizLembra-2.6.0.apk",
-  "notes": "Ciente e uma resposta so. Quem toca em Ciente esta dizendo \"ja sei disto\", e um lembrete que ja se sabe nao precisa continuar em aberto: ele e dado por concluido na mesma hora. O botao Concluir saiu da notificacao, da tela cheia do alarme e da fila de espera. Icone novo: fundo em gradiente com aurora violeta e verde-agua, sino redesenhado com luz vindo de cima e halo atras, e versao de uma cor para o tema dinamico do Android 13. Lembrete apagado agora leva a notificacao junto - antes o alarme era desarmado mas o aviso ficava na barra para sempre. Isso vale tambem para concluir e adiar. E o aviso de lembretes que passaram em branco foi redesenhado e se retira sozinho depois de duas horas, em vez de ficar ocupando a barra ate alguem tocar nele."
+  "version": "2.7.0",
+  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/2.7.0/MunizLembra-2.7.0.apk",
+  "notes": "Folha do caderno em duas canetas, como uma mesa de verdade: o texto todo em azul e o vermelho reservado para dinheiro e valores. Saiu o marca-texto e as cinco cores que deixavam a folha confusa. A pauta agora alinha de verdade - a altura da linha e arredondada em pixels inteiros e o espacamento extra da fonte foi removido, entao cada linha de texto pousa no seu traco do comeco ao fim da folha. Uma linha em branco separa uma anotacao da seguinte. Icone novo: calendario com visto, gradiente violeta, argolas prateadas e brilho de vidro."
 }
