@@ -1,5 +1,5 @@
 {
-  "version": "2.7.0",
-  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/2.7.0/MunizLembra-2.7.0.apk",
-  "notes": "Folha do caderno em duas canetas, como uma mesa de verdade: o texto todo em azul e o vermelho reservado para dinheiro e valores. Saiu o marca-texto e as cinco cores que deixavam a folha confusa. A pauta agora alinha de verdade - a altura da linha e arredondada em pixels inteiros e o espacamento extra da fonte foi removido, entao cada linha de texto pousa no seu traco do comeco ao fim da folha. Uma linha em branco separa uma anotacao da seguinte. Icone novo: calendario com visto, gradiente violeta, argolas prateadas e brilho de vidro."
+  "version": "2.8.0",
+  "apkUrl": "https://github.com/tenmuniz/muniz-lembra/releases/download/2.8.0/MunizLembra-2.8.0.apk",
+  "notes": "Compartilhar virou a porta de entrada: o Muniz Lembra agora aparece na folha de compartilhamento do Android. Mande um texto do WhatsApp, um print ou um PDF e o app abre o lembrete já interpretado — título, data, hora e categoria — só para você conferir e editar. Período com data agora começa no primeiro dia: \"de 8 a 31 de dezembro\" vira dia 8, não 31. Os títulos perderam o rabo que sobrava de uma data cortada no meio. E tem a opção \"Avisar antes\" no editor: marque e escolha 5, 10, 15, 30 minutos ou 1 hora de antecedência."
 }
